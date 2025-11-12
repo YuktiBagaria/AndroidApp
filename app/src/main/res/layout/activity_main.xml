@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@color/app_background_purple"
+        tools:context=".MainActivity">
+
+        <TextView
+            android:id="@+id/textViewWelcome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Welcome!"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="@color/app_primary_purple"
+            android:padding="16dp"
+            android:gravity="center_horizontal"/>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardReminders"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="10dp"
+            app:cardElevation="4dp"
+            android:layout_margin="8dp"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Upcoming Reminders"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/app_primary_purple"/>
+
+                <LinearLayout
+                    android:id="@+id/layoutReminders"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingTop="8dp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardStats"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="10dp"
+            app:cardElevation="4dp"
+            android:layout_margin="8dp"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Today's Stats"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/app_primary_purple"/>
+
+                <TextView
+                    android:id="@+id/textViewAge"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Age: ..."
+                    android:textSize="16sp"
+                    android:layout_marginTop="8dp"/>
+
+                <TextView
+                    android:id="@+id/textViewTotalSleep"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Total Sleep (24h): ..."
+                    android:textSize="16sp"
+                    android:layout_marginTop="4dp"/>
+
+                <TextView
+                    android:id="@+id/textViewTotalFeeds"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Total Feeds (24h): ..."
+                    android:textSize="16sp"
+                    android:layout_marginTop="4dp"/>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <Button
+            android:id="@+id/buttonGoToProfile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Baby Profile"
+            android:backgroundTint="@color/app_primary_purple"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:padding="16dp"
+            android:gravity="center"
+            app:cornerRadius="10dp"
+            android:elevation="4dp"
+            android:layout_margin="8dp"/>
+
+        <Button
+            android:id="@+id/buttonGoToFeeding"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Feeding Tracker"
+            android:backgroundTint="@color/app_primary_purple"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:padding="16dp"
+            android:gravity="center"
+            app:cornerRadius="10dp"
+            android:elevation="4dp"
+            android:layout_margin="8dp"/>
+
+        <Button
+            android:id="@+id/buttonGoToSleep"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sleep Tracker"
+            android:backgroundTint="@color/app_primary_purple"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:padding="16dp"
+            android:gravity="center"
+            app:cornerRadius="10dp"
+            android:elevation="4dp"
+            android:layout_margin="8dp"/>
+
+        <Button
+            android:id="@+id/buttonGoToVaccination"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Vaccination Schedule"
+            android:backgroundTint="@color/app_primary_purple"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:padding="16dp"
+            android:gravity="center"
+            app:cornerRadius="10dp"
+            android:elevation="4dp"
+            android:layout_margin="8dp"/>
+
+        <Button
+            android:id="@+id/buttonCallPediatrician"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Call Pediatrician"
+            android:backgroundTint="?android:attr/colorActivatedHighlight"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:padding="16dp"
+            android:gravity="center"
+            app:cornerRadius="10dp"
+            android:elevation="4dp"
+            android:layout_margin="8dp"/>
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <Button
+            android:id="@+id/buttonLogout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:text="Logout"
+            android:backgroundTint="#C62828"
+            android:textColor="@color/white"/>
+
+    </LinearLayout>
+</ScrollView>

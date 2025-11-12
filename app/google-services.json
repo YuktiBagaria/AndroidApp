@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "635533354057",
+    "firebase_url": "https://babyapp-a3012-default-rtdb.firebaseio.com",
+    "project_id": "babyapp-a3012",
+    "storage_bucket": "babyapp-a3012.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:635533354057:android:fd2a659c517670d7c48b98",
+        "android_client_info": {
+          "package_name": "com.example.babyapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8fJRGtpjBBxJ9iiypHIc4gRs2sqHrWaA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

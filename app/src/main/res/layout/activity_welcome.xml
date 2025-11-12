@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@color/app_background_purple"
+    tools:context=".WelcomeActivity">
+
+    <TextView
+        android:id="@+id/textViewWelcomeTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome to BabyApp"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="@color/app_primary_purple"
+        android:textAlignment="center"/>
+
+    <TextView
+        android:id="@+id/textViewWelcomeSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Track your newborn's journey"
+        android:textSize="18sp"
+        android:textColor="@color/app_primary_purple"
+        android:textAlignment="center"/>
+
+    <Button
+        android:id="@+id/buttonGoToLogin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:text="Login"
+        android:backgroundTint="@color/app_primary_purple"/>
+
+    <Button
+        android:id="@+id/buttonGoToSignUp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Sign Up"
+        android:backgroundTint="@color/app_primary_purple"/>
+
+</LinearLayout>

@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">babyApp</string>
+
+    <string-array name="feeding_types">
+        <item>Select Type</item>
+        <item>Breast Milk</item>
+        <item>Formula</item>
+        <item>Water</item>
+        <item>Solid Food</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="vaccine_status">
+        <item>Pending</item>
+        <item>Done</item>
+    </string-array>
+
+</resources>
